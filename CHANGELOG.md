@@ -182,7 +182,7 @@ All notable changes to the LaunchDarkly Client-side SDK for React will be docume
 ## [3.0.0] - 2022-12-07
 The latest version of this SDK supports LaunchDarkly's new custom contexts feature. Contexts are an evolution of a previously-existing concept, "users." For more information please read the [JavaScript SDK's latest release notes](https://github.com/launchdarkly/js-client-sdk/releases/tag/3.0.0).
 
-For detailed information about this version, please refer to the list below. For information on how to upgrade from the previous version, please read the [migration guide](https://docs.launchdarkly.com/sdk/client-side/react/web-migration-2-to-3).
+For detailed information about this version, please refer to the list below. For information on how to upgrade from the previous version, please read the [migration guide](https://launchdarkly.com/docs/sdk/client-side/react/web-migration-2-to-3?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=react_client_sdk&utm_content=react_client_sdk_changelog).
 
 ### Added:
 
@@ -278,8 +278,8 @@ Updated to version 2.20.1 of the JavaScript SDK, incorporating improvements from
 
 ## [2.22.3] - 2021-06-09
 ### Fixed:
-- Events for the [LaunchDarkly debugger](https://docs.launchdarkly.com/home/flags/debugger) are now properly pre-processed to omit private user attributes, as well as enforce only expected top level attributes are sent.
-- Events for the [LaunchDarkly debugger](https://docs.launchdarkly.com/home/flags/debugger) now include the index of the variation responsible for the evaluation result.
+- Events for the [LaunchDarkly debugger](https://launchdarkly.com/docs/home/releases/live-events?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=react_client_sdk&utm_content=react_client_sdk_changelog) are now properly pre-processed to omit private user attributes, as well as enforce only expected top level attributes are sent.
+- Events for the [LaunchDarkly debugger](https://launchdarkly.com/docs/home/releases/live-events?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=react_client_sdk&utm_content=react_client_sdk_changelog) now include the index of the variation responsible for the evaluation result.
 
 
 ## [2.22.2] - 2021-04-06
